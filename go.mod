@@ -1,6 +1,6 @@
 module github.com/mkoepf/claude-code-config-cleaner
 
-go 1.25.9
+go 1.27.5
 
 require github.com/stretchr/testify v1.11.1
 
